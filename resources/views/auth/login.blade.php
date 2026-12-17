@@ -25,13 +25,6 @@
             </div>
             <button type="submit" class="btn btn-primary" style="width:100%;">Masuk</button>
         </form>
-
-        <hr style="border:none; border-top:1px solid var(--border); margin:18px 0;">
-        <div style="background:#f8fafc; padding:10px 12px; border-radius:6px; font-size:12.5px;">
-            <strong>Akun Demo (Seeder):</strong><br>
-            Pemilik/Admin: <code>admin@queencake.local</code> / <code>password</code><br>
-            Pelanggan: <code>pelanggan@queencake.local</code> / <code>password</code>
-        </div>
         <p class="text-muted mt-3" style="text-align:center;">
             Belum punya akun pelanggan? <a href="{{ route('register') }}">Daftar di sini</a>
         </p>
