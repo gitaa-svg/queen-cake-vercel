@@ -1,0 +1,17 @@
+﻿/.vercel
+/.env.vercel
+/.env.*.local
+/node_modules
+/vendor
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/tests
+/.phpunit.cache
+/.git
+/.claude
+/.agents
+/.junie
+/.ai
